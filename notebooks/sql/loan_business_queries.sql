@@ -1,4 +1,3 @@
-practical SQL scenarios covering loan analysis...
 
 
 
